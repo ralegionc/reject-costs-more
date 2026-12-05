@@ -1,0 +1,6 @@
+apiVersion: v2
+name: reject-costs-more
+description: Weekly cookie-banner audit. API, crawler workers that scale with the queue, and the web front end.
+type: application
+version: 0.2.0
+appVersion: "2.0.0"

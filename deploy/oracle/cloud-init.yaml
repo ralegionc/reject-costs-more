@@ -1,0 +1,22 @@
+#cloud-config
+# Paste this into "Advanced options > Initialization script" when creating the Oracle VM
+# (Ubuntu 24.04, Ampere A1). It installs Docker, opens ports 80 and 443 in the VM's own
+# firewall, and sets up a nightly database backup. The app itself is copied over afterwards.
+
+package_update: true
+package_upgrade: true
+packages:
+  - docker.io
+  - docker-compose-v2
+  - git
+  - unattended-upgrades
+
+runcmd:
+  # Oracle's Ubuntu images ship iptables rules that reject everything except SSH.
+  - iptables -I INPUT 1 -p tcp -m multiport --dports 80,443 -m conntrack --ctstate NEW -j ACCEPT
+  - netfilter-persistent save
+  - usermod -aG docker ubuntu
+  - systemctl enable --now docker
+  - mkdir -p /home/ubuntu/backups && chown ubuntu:ubuntu /home/ubuntu/backups
+  # Nightly Postgres dump at 04:30 server time, keeping the last 14.
+  - echo '30 4 * * * ubuntu /home/ubuntu/reject-costs-more/deploy/backup.sh >> /home/ubuntu/backups/backup.log 2>&1' > /etc/cron.d/rcm-backup

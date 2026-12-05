@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_style.css"></head><body>
+<h1>Shadow</h1><div id="host"></div>
+<script>
+const root=document.getElementById('host').attachShadow({mode:'open'});
+root.innerHTML='<div style="position:fixed;bottom:0;left:0;right:0;background:#eee;padding:16px">This website uses cookies. <button id="a">Accept</button> <button id="d">Decline</button></div>';
+root.getElementById('a').onclick=()=>root.innerHTML='';root.getElementById('d').onclick=()=>root.innerHTML='';
+</script></body></html>

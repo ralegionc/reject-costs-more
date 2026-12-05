@@ -1,0 +1,41 @@
+url,name,category
+https://www.hydroquebec.com/,Hydro-Québec,Utilities
+https://www.energir.com/,Énergir,Utilities
+https://www.stm.info/,STM,Transit
+https://www.exo.quebec/,exo,Transit
+https://bixi.com/,BIXI,Transit
+https://www.quebec.ca/,Gouvernement du Québec,Government
+https://montreal.ca/,Ville de Montréal,Government
+https://www.ville.quebec.qc.ca/,Ville de Québec,Government
+https://www.sepaq.com/,Sépaq,Government
+https://www.saq.com/,SAQ,Retail
+https://www.simons.ca/,Simons,Retail
+https://www.jeancoutu.com/,Jean Coutu,Retail
+https://www.iga.net/,IGA,Retail
+https://www.metro.ca/,Metro,Retail
+https://www.renodepot.com/,Réno-Dépôt,Retail
+https://www.archambault.ca/,Archambault,Retail
+https://www.uniprix.com/,Uniprix,Retail
+https://www.pharmaprix.ca/,Pharmaprix,Retail
+https://www.ssense.com/,SSENSE,Retail
+https://www.aldoshoes.com/,ALDO,Retail
+https://www.desjardins.com/,Desjardins,Finance
+https://www.bnc.ca/,Banque Nationale,Finance
+https://www.beneva.ca/,Beneva,Finance
+https://www.lapresse.ca/,La Presse,News
+https://www.ledevoir.com/,Le Devoir,News
+https://www.journaldemontreal.com/,Journal de Montréal,News
+https://www.tvanouvelles.ca/,TVA Nouvelles,News
+https://ici.radio-canada.ca/,Radio-Canada,News
+https://www.noovo.ca/,Noovo,News
+https://www.telequebec.tv/,Télé-Québec,News
+https://www.videotron.com/,Vidéotron,Telecom
+https://www.fizz.ca/,Fizz,Telecom
+https://www.mcgill.ca/,McGill University,Education
+https://www.concordia.ca/,Concordia University,Education
+https://www.umontreal.ca/,Université de Montréal,Education
+https://www.ulaval.ca/,Université Laval,Education
+https://www.cirquedusoleil.com/,Cirque du Soleil,Entertainment
+https://www.mtl.org/,Tourisme Montréal,Tourism
+https://www.cgi.com/,CGI,Business
+https://www.couche-tard.com/,Couche-Tard,Business

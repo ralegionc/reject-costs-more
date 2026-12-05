@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_style.css"></head><body>
+<h1>Cookie leak</h1>
+<div class="banner" id="b">We use cookies.
+<button onclick="document.getElementById('b').remove()">Accept</button>
+<button onclick="document.getElementById('b').remove();document.cookie='_ga=GA1.1.123; path=/';document.cookie='lang=fr; path=/'">Reject</button></div>
+</body></html>

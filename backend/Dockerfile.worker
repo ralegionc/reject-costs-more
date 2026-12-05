@@ -1,0 +1,13 @@
+# Microsoft's Playwright image ships Chromium and its system libraries, for both amd64 and
+# arm64 (Oracle's Ampere servers). Its version must match the playwright pin in requirements.
+FROM mcr.microsoft.com/playwright/python:v1.61.0-noble
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /app
+COPY requirements-api.txt requirements-worker.txt ./
+RUN pip install --no-cache-dir -r requirements-worker.txt
+COPY rcm ./rcm
+COPY alembic.ini ./
+COPY migrations ./migrations
+RUN mkdir -p /data && chown pwuser /data
+USER pwuser
+CMD ["python", "-m", "rcm.worker"]

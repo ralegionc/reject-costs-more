@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Dark-mode steps of the reference categorical palette: slot 1 blue for accept, slot 2 orange
+   for reject (an adjacent pair that passes the colour-blind check on the dark surface). */
+@theme {
+  --color-surface: #191919;
+  --color-surface-2: #222222;
+  --color-line: #333333;
+  --color-ink: #efefef;
+  --color-ink-2: #9c9c9c;
+  --color-accept: #338ced;
+  --color-reject: #e76624;
+  --color-good: #0aac23;
+  --color-critical: #dc3c3d;
+  --font-sans: "Inter", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+}
+
+html {
+  color-scheme: dark;
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,5 @@
+body{font-family:sans-serif;margin:0}
+.banner{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:10}
+.panel{position:fixed;top:60px;left:30%;width:40%;background:#fff;color:#000;border:1px solid #999;padding:16px;z-index:11}
+.hidden{display:none}
+.tall{height:3000px}

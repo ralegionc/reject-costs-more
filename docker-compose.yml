@@ -1,0 +1,97 @@
+# Whole stack on one machine: Postgres, the API, the crawler worker, and Caddy serving the site.
+#   docker compose up -d --build
+name: reject-costs-more
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: rcm
+      POSTGRES_USER: rcm
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rcm -d rcm"]
+      interval: 10s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no"]  # only live progress and rate limits
+
+  api:
+    build: { context: ./backend, dockerfile: Dockerfile.api }
+    restart: unless-stopped
+    env_file: .env
+    environment: &backend-env
+      DATABASE_URL: postgresql+psycopg://rcm:${POSTGRES_PASSWORD}@db:5432/rcm
+      DATA_DIR: /data
+      SEED_FILE: /seed/${SEED_LIST:-quebec_seed.csv}
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - appdata:/data
+      - ./sites:/seed:ro
+    depends_on:
+      db: { condition: service_healthy }
+
+  worker:
+    build: { context: ./backend, dockerfile: Dockerfile.worker }
+    restart: unless-stopped
+    env_file: .env
+    environment: *backend-env
+    volumes:
+      - appdata:/data
+      - ./sites:/seed:ro
+    shm_size: 1gb
+    depends_on:
+      # The API creates the tables and loads the seed list; the worker starts once that is done.
+      api: { condition: service_healthy }
+
+  web:
+    build: ./web
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [api]
+
+  # Monitoring, off by default:  docker compose --profile monitoring up -d
+  # Grafana listens on the server's localhost only; open it through an SSH tunnel:
+  #   ssh -L 3000:localhost:3000 ubuntu@YOUR_IP   then browse http://localhost:3000
+  prometheus:
+    image: prom/prometheus:v3.4.0
+    profiles: [monitoring]
+    restart: unless-stopped
+    volumes:
+      - ./deploy/monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - promdata:/prometheus
+
+  grafana:
+    image: grafana/grafana:12.0.1
+    profiles: [monitoring]
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:-change-me}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - ./deploy/monitoring/grafana:/etc/grafana/provisioning:ro
+      - grafanadata:/var/lib/grafana
+    depends_on: [prometheus]
+
+volumes:
+  promdata:
+  grafanadata:
+  pgdata:
+  appdata:
+  caddy_data:
+  caddy_config:

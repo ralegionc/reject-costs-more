@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "rcm.name" . }}-worker
+  labels: {{- include "rcm.labels" . | nindent 4 }}
+    app.kubernetes.io/component: worker
+spec:
+  replicas: {{ .Values.worker.minReplicas }}
+  selector: { matchLabels: { app.kubernetes.io/instance: {{ .Release.Name }}, app.kubernetes.io/component: worker } }
+  template:
+    metadata:
+      labels: {{- include "rcm.labels" . | nindent 8 }}
+        app.kubernetes.io/component: worker
+      annotations: { prometheus.io/scrape: "true", prometheus.io/port: "9100" }
+    spec:
+      # Workers claim jobs with SELECT ... FOR UPDATE SKIP LOCKED, so any number can share the queue.
+      terminationGracePeriodSeconds: 200  # lets a running audit finish (AUDIT_TIMEOUT_S is 180)
+      containers:
+        - name: worker
+          image: {{ include "rcm.image" (dict "root" . "component" "worker") }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          env:
+            {{- include "rcm.env" . | nindent 12 }}
+            - name: WORKER_CONCURRENCY
+              value: {{ .Values.worker.concurrency | quote }}
+          envFrom: [{ secretRef: { name: {{ .Values.existingSecret }} } }]
+          ports: [{ name: metrics, containerPort: 9100 }]
+          resources: {{- toYaml .Values.worker.resources | nindent 12 }}
+          volumeMounts:
+            - { name: screenshots, mountPath: /data }
+            - { name: shm, mountPath: /dev/shm }
+      volumes:
+        - name: screenshots
+          persistentVolumeClaim: { claimName: {{ include "rcm.name" . }}-screenshots }
+        - name: shm
+          emptyDir: { medium: Memory, sizeLimit: 1Gi }
+{{- if .Values.keda.enabled }}
+---
+# KEDA reads the queue length straight from Postgres and scales workers to match.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: {{ include "rcm.name" . }}-worker
+spec:
+  scaleTargetRef: { name: {{ include "rcm.name" . }}-worker }
+  minReplicaCount: {{ .Values.worker.minReplicas }}
+  maxReplicaCount: {{ .Values.worker.maxReplicas }}
+  cooldownPeriod: 600
+  triggers:
+    - type: postgresql
+      metadata:
+        query: "SELECT count(*) FROM audits WHERE status = 'queued'"
+        targetQueryValue: {{ .Values.worker.queuedPerWorker | quote }}
+        connectionFromEnv: KEDA_POSTGRES_CONNECTION
+{{- end }}

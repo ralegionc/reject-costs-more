@@ -1,0 +1,11 @@
+.env
+.venv/
+data/
+__pycache__/
+*.db
+.pytest_cache/
+web/node_modules/
+web/dist/
+deploy/terraform/**/.terraform/
+deploy/terraform/**/terraform.tfvars
+deploy/terraform/**/*.tfstate*

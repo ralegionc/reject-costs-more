@@ -1,0 +1,42 @@
+# Images built from this repository and pushed to a registry you control.
+image:
+  registry: ghcr.io/YOUR_GITHUB_USER
+  tag: "2.0.0"
+  pullPolicy: IfNotPresent
+
+# Postgres and Redis are expected to exist already (a managed service, or e.g. the Bitnami charts).
+# The secret holds DATABASE_URL, ADMIN_TOKEN, KEDA_POSTGRES_CONNECTION (the same database in libpq form,
+# "host=... user=... password=... dbname=..."), and optionally SESSION_SECRET, GITHUB_CLIENT_ID/SECRET, SMTP_*.
+existingSecret: rcm-secrets
+redisUrl: redis://rcm-redis-master:6379/0
+publicUrl: https://rcm.example.com
+
+api:
+  replicas: 2
+  resources: { requests: { cpu: 100m, memory: 256Mi }, limits: { memory: 512Mi } }
+
+worker:
+  # Scaled by KEDA from the number of queued audits; without KEDA it stays at minReplicas.
+  minReplicas: 1
+  maxReplicas: 6
+  queuedPerWorker: 40
+  concurrency: 2
+  resources: { requests: { cpu: 500m, memory: 1Gi }, limits: { memory: 2Gi } }
+
+web:
+  replicas: 2
+  resources: { requests: { cpu: 50m, memory: 64Mi }, limits: { memory: 128Mi } }
+
+ingress:
+  enabled: true
+  className: nginx
+  host: rcm.example.com
+  tlsSecret: rcm-tls
+
+keda:
+  enabled: true
+
+screenshots:
+  # Shared by the API (serves them) and the workers (write them); needs a ReadWriteMany class.
+  storageClass: ""
+  size: 20Gi

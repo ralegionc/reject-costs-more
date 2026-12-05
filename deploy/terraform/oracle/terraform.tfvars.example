@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars (never commit it). Values come from the Oracle console:
+# Profile > User settings > API keys > Add API key shows the fingerprint and a config snippet.
+region               = "ca-montreal-1"
+tenancy_ocid         = "ocid1.tenancy.oc1..xxxx"
+user_ocid            = "ocid1.user.oc1..xxxx"
+api_key_fingerprint  = "aa:bb:cc:..."
+api_private_key_path = "C:/Users/you/.oci/oci_api_key.pem"
+ssh_public_key_path  = "C:/Users/you/.ssh/id_ed25519.pub"
+ssh_allowed_cidr     = "203.0.113.7/32"

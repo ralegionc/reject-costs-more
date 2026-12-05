@@ -1,0 +1,19 @@
+# Runs Alembic migrations once per install or upgrade, before new pods start, so replicas never race.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ include "rcm.name" . }}-migrate-{{ .Release.Revision }}
+  labels: {{- include "rcm.labels" . | nindent 4 }}
+  annotations:
+    helm.sh/hook: pre-install,pre-upgrade
+    helm.sh/hook-delete-policy: before-hook-creation,hook-succeeded
+spec:
+  backoffLimit: 2
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: migrate
+          image: {{ include "rcm.image" (dict "root" . "component" "api") }}
+          command: ["python", "-c", "from rcm.db import init_db; init_db(force=True)"]
+          envFrom: [{ secretRef: { name: {{ .Values.existingSecret }} } }]
