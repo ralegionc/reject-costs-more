@@ -34,7 +34,8 @@ async def popup_text(tmp_path, host, payload):
                 status=200, content_type="application/json", body=json.dumps(payload)))
             page = await ctx.new_page()
             await page.goto(f"chrome-extension://{ext_id}/popup.html?host={host}")
-            await page.wait_for_function("!document.body.innerText.includes('Looking this site up')")
+            # A locator wait, not wait_for_function: the extension's CSP forbids evaluating strings
+            await page.get_by_text("Looking this site up").wait_for(state="hidden")
             return await page.inner_text("body")
         finally:
             await ctx.close()
