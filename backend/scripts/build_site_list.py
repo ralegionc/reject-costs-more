@@ -4,7 +4,7 @@ Takes the highest-ranked .ca / .quebec domains, fetches each homepage once, and 
 ones with a Quebec signal: a French page language, a Quebec postal code (G, H or J), or a
 .qc.ca / .quebec address. Writes url,name,category,rank,signal as CSV.
 
-    python scripts/build_site_list.py --tranco top-1m.csv --top 4000 --out ../sites/quebec_sites.csv
+    python scripts/build_site_list.py --tranco top-1m.csv --top 12000 --out ../sites/quebec_sites.csv
 """
 
 from __future__ import annotations
@@ -66,7 +66,7 @@ async def probe(client: httpx.AsyncClient, rank: int, domain: str, sem: asyncio.
 async def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tranco", required=True, type=Path)
-    ap.add_argument("--top", type=int, default=4000, help="how many .ca domains to probe, best-ranked first")
+    ap.add_argument("--top", type=int, default=12000, help="how many .ca domains to probe, best-ranked first")
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--concurrency", type=int, default=24)
     args = ap.parse_args()

@@ -14,6 +14,7 @@ https://www.autotrader.ca/,New and Used Cars for Sale | AutoTrader.ca,,15097,qc-
 https://www.quebec.ca/,Bienvenue sur Québec.ca | Gouvernement du Québec,,15778,lang-fr
 https://www.noovomoi.ca/,"Noovo Moi | Lifestyle : mode, beauté, déco, santé, horoscope et vedettes",,19062,lang-fr
 https://www.usherbrooke.ca/,Université de Sherbrooke,,20412,lang-fr
+https://www.pagesjaunes.ca/,"Trouvez des entreprises, des produits, des recommandations et des offres sur Pag",,24165,lang-fr
 https://www.rapide.net/,Hébergeur Web depuis 2003 au Canada - Meilleur hébergeur web au Canada,,24295,lang-fr
 https://www.bdc.ca/,BDC - The Bank for Canadian Entrepreneurs,,32517,qc-postal-code
 https://www.viarail.ca/,VIA Rail Canada: Train travel in Canada,,40102,qc-postal-code
@@ -47,7 +48,6 @@ https://www.sqdc.ca/,Vente de cannabis en ligne et en succursale au Québec | SQ
 https://intelcom.ca/,Service de livraison rapide et efficace au Canada | Intelcom,,88950,lang-fr
 https://www.restomontreal.ca/,"Guide des Restaurants à Montréal : Menus, Photos & Avis | RestoMontreal",,90516,lang-fr
 https://www.electionsquebec.qc.ca/,Élections Québec – Notre institution est neutre et impartiale,,91386,qc-domain
-https://www.iheartradio.ca/,iHeartRadio Canada,,91494,lang-fr
 https://www.jysk.ca/,"JYSK CA: Furniture, Mattresses, Home Decor, Bedding, Bath",,95648,qc-postal-code
 https://www.pretnumerique.ca/,PRETNUMERIQUE.CA - Votre bibliothèque au bout des doigts,,97540,lang-fr
 https://www.ratehub.ca/,Ratehub.ca: Compare Mortgages and Personal Finance Products,,100009,qc-postal-code
@@ -98,6 +98,7 @@ https://www.inmemoriam.ca/,InMemoriam : avis de décès et nécrologie au Canada
 https://portailparents.ca/,Portail Parents,,210526,lang-fr
 https://www.recettes.qc.ca/,Recettes du Québec | Les meilleures RECETTES du Québec,,211622,qc-domain
 https://www.donneesquebec.ca/,Données Québec – Données ouvertes du Québec,,219860,lang-fr
+https://www.guichetemplois.gc.ca/,Guichet-Emplois,,220400,lang-fr
 https://www.mazda.ca/,"Mazda Canada: Mazda Canada : VUS, VÉ, voitures intermédiaires, compactes et mult",,221482,lang-fr
 https://www.billets.ca/,"Billets.ca | Billets de Concert, Sport, Spectacle et Humour - Soyez Là | Billets",,225876,lang-fr
 https://www.fairstone.ca/,"Fairstone | Personal Loans & Quick Loans From $500-$50,000",,227838,qc-postal-code
@@ -105,7 +106,6 @@ https://www.restoquebec.ca/,"Guide des Restaurants à Québec : Menus, Photos & 
 https://www.latribune.ca/,La Tribune | Le média coopératif des gens de l'Estrie,,228775,lang-fr
 https://aubaine.ca/,"aubaine.ca — Circulaires, rabais et aubaines au Canada",,231551,lang-fr
 https://voir.lactualite.com/,"VOIR — Quoi faire au Québec : spectacles, concerts et sorties",,231597,lang-fr
-https://www.pagesjaunes.ca/,"Trouvez des entreprises, des produits, des recommandations et des offres sur Pag",,236105,lang-fr
 https://www.beneva.ca/,Beneva | Assurances et services financiers,,237143,lang-fr
 https://www.exoweb.ca/,ExoWeb - Internet Solutions,,238757,qc-postal-code
 https://www.b2b2c.ca/,"Fournisseur Internet, Téléphonie IP & Interurbain | B2B2C",,241412,lang-fr
@@ -142,6 +142,7 @@ https://www.uqat.ca/,Accueil - L'Université du Québec en Abitibi-Témiscamingu
 https://www.otogo.ca/,Autos et voitures usagées à vendre partout au Québec | Otogo,,305150,lang-fr
 https://www.selection.ca/,"Sélection du Reader's Digest | Santé, forme, nutrition, cuisine, voyage, maison ",,305540,lang-fr
 https://www.crim.ca/,CRIM | Centre de Recherche Informatique de Montréal,,305652,lang-fr
+https://www.ticketpro.ca/,"Ticketpro.ca - Vente de billets, Purchase tickets online",,306220,lang-fr
 https://alienperformance.ca/,Alien Performance | Produits de performance automobile,,306977,lang-fr
 https://www.soumissionrenovation.ca/,Entrepreneurs qualifiés en rénovations | Soumission Rénovation,,307007,lang-fr
 https://reactif.ca/,"Agence marketing, région de Montréal | Reactif",,308493,lang-fr
@@ -194,6 +195,7 @@ https://www.cshq.ca/,Soumissions en Construction & Renovation au Québec | CSHQ,
 https://www.wordans.ca/,Wholesale Clothing and Accessories | Wordans Canada,,407341,qc-postal-code
 https://arsenalsports.ca/,Arsenal Sports,,408429,lang-fr
 https://www.canvia.ca/,"Canvia | Beauty & Skincare — Hair, Retinol, Vitamin C",,417190,qc-postal-code
+https://www.stihl.ca/,Notre site STIHL Canada | STIHL,,420055,lang-fr
 https://www.211qc.ca/,211 Grand Montréal,,420497,lang-fr
 https://www.dawsoncollege.qc.ca/,Dawson College,,420796,qc-domain
 https://restaurantchezhenri.ca/,"Restaurant Chez Henri | Livraison, comptoir ou salle à manger à Joliette",,421124,lang-fr
@@ -346,3 +348,163 @@ https://www.shawinigan.ca/,Accueil - Ville de Shawinigan,,666710,lang-fr
 https://www.oxymax.ca/,"Gaz industriels, soudage et robotique | OXYMAX",,669467,lang-fr
 https://www.clairefrance.ca/,Claire France 14+ | Vêtements Taille Plus Femmes,,672063,lang-fr
 https://grc.ca/,Gendarmerie royale du Canada | Gendarmerie royale du Canada,,673075,lang-fr
+https://stlaval.ca/,STL | Votre service de transport collectif à Laval,,674452,lang-fr
+https://www.cinestarz.ca/,Cine Starz | Movie Theater,,677369,qc-postal-code
+https://necrologie.ca/,Nécrologie.ca | Avis de décès au Québec et au Canada,,677795,lang-fr
+https://123media.ca/,"123Media, solution de recrutement pour l'affichage d'offre d'emploi au Québec",,678679,qc-postal-code
+https://www.cablevision.qc.ca/,Accueil | Cablevision,,679619,qc-domain
+https://pomerleau.ca/,Pomerleau: Entreprise de construction | Leader en innovation,,681347,lang-fr
+https://www.loreal.com/,L'Oréal Groupe | Canada,,682131,qc-postal-code
+https://www.programmemoi.ca/,Toutes vos récompenses sur votre carte MOI | Programme Moi,,683524,lang-fr
+https://prospection.qc.ca/,Accueil | Prospection,,684074,qc-domain
+https://ivado.ca/,Accueil | IVADO,,686993,lang-fr
+https://www.charliebcollection.ca/,Women's Clothing for Comfort and Style Canada | Charlie B – Charlie B Collection,,687798,qc-postal-code
+https://www.m-x.ca/,TMX - Bourse de Montréal,,689338,lang-fr
+https://www.4tires.ca/,Tires in Canada | Shop Tires Online at the Best Prices,,690028,qc-postal-code
+https://bios.ca/,Informatique Gatineau — Services informatiques gérés | Bios,,691545,lang-fr
+https://deploydepot.ca/,DeployDepot.ca - Canada's IT and Telecom Leader,,693784,qc-postal-code
+https://www.netlinux.ca/,Accueil - NetLinux,,693881,lang-fr
+https://maisonlavande.ca/,Champs de Lavande au Québec & Boutique | La Maison Lavande,,693940,lang-fr
+https://soquij.qc.ca/,Accueil | SOQUIJ,,695483,qc-domain
+https://www.sudouestdesign.com/,Sud-Ouest Design | Conception site Web à Salaberry-de-Valleyfield,,695760,lang-fr
+https://olympique.ca/,Accueil - Équipe Canada,,695779,lang-fr
+https://www.pointe-claire.ca/,"Ville de Pointe-Claire | Services municipaux, activités et vie…",,695933,lang-fr
+https://www.cegepjonquiere.ca/,Accueil | Cégep de Jonquière,,696865,lang-fr
+https://alliancewebmarketing.ca/,Alliance Web Marketing,,698261,lang-fr
+https://lecoupdegrace.ca/,Le Coup de Grâce - Recettes décadentes par Samuel Joubert,,698622,lang-fr
+https://csviamonde.ca/,CS Viamonde | Écoles publiques francophones en Ontario | Éducation en langue fra,,702995,lang-fr
+https://excellentphoto.ca/,Camera Store in Canada | Cameras & Lenses | Excellent Photo,,706724,qc-postal-code
+https://boka.ca/,Boka - Meubles à prix d'entrepôt - Livraison gratuite au Québec,,710915,lang-fr
+https://www.bibliothequedequebec.qc.ca/,Bibliothèque de Québec – Découvrir. Se divertir. Rêver. - Bibliothèques de la vi,,713067,qc-domain
+https://groupetcj.ca/,"TCJ | Cabinet d'avocats, notaires et services conseils",,713193,lang-fr
+https://crifpe.ca/,CRIFPE – Accueil,,715026,lang-fr
+https://vinnistore.ca/,ViNNiStore – Official Home Page – Canadian Auto Parts & Tools Online Store,,715231,qc-postal-code
+https://semiweb.ca/,Semiweb — Développement logiciel spécialisé pour la santé et la recherche,,719623,lang-fr
+https://lescoops.ca/,Les Coops de l’information – La voix des régions,,721614,lang-fr
+https://www.inter-vision.ca/,Inter-vision Inc | Graphic Design | logo | Branding | Gatineau | Ottawa | Montre,,724536,qc-postal-code
+https://argonauts.ca/,Home | Toronto Argonauts,,727153,qc-postal-code
+https://performancenc.ca/,Véhicules récréatifs neufs et usagés - Performance NC,,727255,lang-fr
+https://www.papcom.qc.ca/,Papeterie commerciale,,729898,qc-domain
+https://www.carrousel.ca/,Carrousel : Distributeur de solutions d'emballage et d'hygiène,,732140,lang-fr
+https://www.decomurale.ca/,Decomurale,,734474,lang-fr
+https://www.perfection.ca/,Perfection :: Accueil,,736895,lang-fr
+https://www.som.ca/,La recherche marketing et la stratégie au service des entreprises | SOM,,738423,lang-fr
+https://www.cegepadistance.ca/,Cégep à distance | Étudiants,,739726,lang-fr
+https://www.groupetva.ca/,Bienvenue sur Groupe TVA | Groupe TVA,,740890,lang-fr
+https://www.ubqt.ca/,"UBQT, Nuage d'ici",,741169,lang-fr
+https://normand.ca/,"Normand | Machinerie, outils et fournitures pour le travail du bois",,743689,lang-fr
+https://www.aecq.ca/,Accueil - AECQ,,750853,lang-fr
+https://alterfina.ca/,Solutions financières rapides et sans enquête de crédit | Alterfina Québec,,752504,lang-fr
+https://www.bsf.ca/,Boutiques San Francisco | Vêtements Tendance pour Femmes,,761476,lang-fr
+https://www.circulaires.ca/,Circulaires.ca,,765280,lang-fr
+https://www.cmontmorency.qc.ca/,Collège Montmorency : Avance à ta façon,,766110,qc-domain
+https://www.collegeahuntsic.qc.ca/,Collège Ahuntsic | Cégep à Montréal,,766494,qc-domain
+https://www.collegefrancais.ca/,Collège Français – Établissement privé d’enseignement de langue française,,766495,lang-fr
+https://collegesaintsacrement.qc.ca/,Collège Saint-Sacrement | Collège privé à Terrebonne,,766501,qc-domain
+https://concours-en-ligne.ca/,Concours en ligne Québec,,766802,lang-fr
+https://conservateur.quebec/,"Parti conservateur du Québec – Un Québec fort, prospère et uni",,766928,qc-domain
+https://creditbook.ca/,Creditbook - Risk Management,,767677,qc-postal-code
+https://www.ddlc.ca/,DekHockey de la Capitale DDLC | Bienvenue,,769434,lang-fr
+https://deladurantaye.qc.ca/,Accueil - De la Durantaye et Fils,,769628,qc-domain
+https://fastco.ca/,Home,,777320,qc-postal-code
+https://www.francoislemay.ca/,François Lemay - Éveilleur de conscience,,779134,lang-fr
+https://gabriel.ca/,Groupe Gabriel | Concessionnaires Automobiles Et Motos,,780023,lang-fr
+https://gamachenadeau.ca/,Maison Gamache Nadeau - Maison funéraire Audet,,780204,lang-fr
+https://www.garantieavantageplus.ca/,Garantie Avantage Plus,,780483,lang-fr
+https://getg9.ca/,Help prevent HPV-related cancers with GARDASIL®9,,781093,qc-postal-code
+https://groupepronature.ca/,"Pronature : passionnés de plein air, chasse et pêche — Groupe Pronature",,782972,lang-fr
+https://www.illicoplus.ca/,Vos productions originales et encore plus | illico+,,787889,lang-fr
+https://www.jardindevicky.ca/,Jardin de Vicky,,790484,lang-fr
+https://www.joseedistasio.ca/,"Josée di Stasio - Recettes, dossiers, savoir-faire et art de vivre",,791759,lang-fr
+https://www.legrenier.ca/,Grenier | Mode pour Femmes – Le Grenier,,797242,lang-fr
+https://www.lelunch.ca/,"Le Lunch | Service de traiteur pour écoles - Repas santé, Diner, Lunch",,797282,lang-fr
+https://www.libellum.ca/,Logiciel de facturation Québécois gratuit - Libellum,,797648,lang-fr
+https://logisvert.ca/,Programme LogisVert d'Hydro-Québec,,798653,lang-fr
+https://lotodamedecoeur.ca/,Fondation Santé Outaouais,,799000,lang-fr
+https://mediat.ca/,MédiAT | Accueil,,802400,lang-fr
+https://mendomedical.ca/,Canada’s Largest Selection of Medical Cannabis | Mendo,,802930,qc-postal-code
+https://misskit.ca/,Misskit Photo | Photographie et graphisme | Lanaudière,,804281,lang-fr
+https://oraki.ca/,"ORAKI | Vêtements pour femmes, chandails et leggings.",,812111,lang-fr
+https://www.ordrepsy.qc.ca/,Accueil - Ordre des psychologues du Québec,,812195,qc-domain
+https://www.playojo.com/,Casino en ligne Canada | Jouez à des jeux en argent réel,,816202,lang-fr
+https://www.prevnar20.ca/,"Help prevent pneumococcal pneumonia with Pfizer’s Prevnar 20 vaccine, as recomme",,817660,qc-postal-code
+https://www.profab.ca/,ProFab | Construction modulaire et maisons préfabriquées,,817948,lang-fr
+https://regieessencequebec.ca/,Régie Essence Québec | Carte des prix de l'essence et du carburant diesel,,820939,lang-fr
+https://www.reine-marie.qc.ca/,Collège Reine-Marie – École Privée à Montréal,,820989,qc-domain
+https://www.reperes.qc.ca/,Accueil | Repères,,821179,qc-domain
+https://www.salonbergeron.ca/,Salon funéraire Bergeron - 100 ans d’histoires,,823784,lang-fr
+https://www.simplex.ca/,Location d'outils et équipements | Simplex,,827174,lang-fr
+https://simulatedhockeymanager.ca/,SHM - Simulated Hockey Manager | Créer ou rejoindre des ligues simulées en ligne,,827220,lang-fr
+https://www.smaaart.ca/,SMAAART | Logiciel de gestion concessionnaire automobile,,828091,lang-fr
+https://spadequebec.ca/,Accueil - SPA de Québec,,829306,lang-fr
+https://www.sram.qc.ca/,service régional d'admission du montréal métropolitain,,829837,qc-domain
+https://www.studiofamilial.ca/,Découvrez le Studio Familial - Studio Familial,,830683,qc-postal-code
+https://tiempo.ca/,Tiempo,,834714,lang-fr
+https://uontario.ca/,Université de l’Ontario français (UOF),,838959,lang-fr
+https://voyage.gc.ca/,Voyage et tourisme,,841729,lang-fr
+https://www.ciussscentreouest.ca/,Santé Québec Centre-Ouest-de-l’Île-de-Montréal – Universitaire | Santé Québec Ce,,850347,lang-fr
+https://lecanalauditif.ca/,Le Canal Auditif: le blogue québécois des musiques indépendantes,,856836,lang-fr
+https://fillion.ca/,Fillion Électronique - votre expert en électronique depuis 1956.,,858778,lang-fr
+https://www.fyple.ca/,Find businesses and services in Canada,,860902,qc-postal-code
+https://www.themobileshop.ca/,"Téléphones cellulaires, forfaits mobiles et offres | La Boutique Mobile",,861167,lang-fr
+https://dndinc.ca/,Consultants DND – Mechanical and Electrical Engineering,,861644,lang-fr
+https://www.empego.ca/,Optimisez les consultations en pharmacie - Empego,,862352,lang-fr
+https://pmesolution.ca/,"L'Agence Web des Laurentides | WordPress, OpenCart, PrestaShop, PHP",,864609,lang-fr
+https://mycloud.ca/,MyCloud – MyCLoud.ca (MyCloud) est une entreprise en informatique spécialisée en,,866627,lang-fr
+https://www.kpi-tech.ca/,Kpi-Tech — Solutions Digitales Québec,,867303,lang-fr
+https://www.keolisna.com/,Kéolis Canada,,869270,lang-fr
+https://www.moviescreen.ca/,"FilmEcran.fr · Films, cinémas et séances près de Paris",,872439,lang-fr
+https://www.crossdrilledrotors.ca/,Cross-Drilled Brake Rotors Canada - Quality Car Brakes,,883707,qc-postal-code
+https://www.guidehabitation.ca/,Guide Habitation — Projets immobiliers au Québec,,891002,lang-fr
+https://janegoodall.ca/,Jane Goodall Institute of Canada | Advancing Dr. Jane's Mission : Jane Goodall,,894419,qc-postal-code
+https://moto-expert.ca/,Moto-Expert Saint-Hyacinthe,,894610,lang-fr
+https://dataworld.ca/,Dataworld | Authorized B2B IT Reseller in Canada Since 1979,,895314,qc-postal-code
+https://www.drummondville.ca/,Ville de Drummondville -,,896797,lang-fr
+https://www.inesss.qc.ca/,INESSS: inesss.qc.ca,,896984,qc-domain
+https://victoriaville.ca/,Victoriaville | Ville de Victoriaville,,901899,lang-fr
+https://delisoft.ca/,Conception site web Longueuil - Agence web Rive-Sud Montréal,,904752,lang-fr
+https://sjsr.ca/,Accueil - Ville de Saint-Jean-sur-Richelieu,,909238,lang-fr
+https://www.aupieddecochon.ca/,Au Pied de Cochon - Au Pied de Cochon,,911984,qc-postal-code
+https://sportstats.one/,Sportstats,,912058,qc-postal-code
+https://igloofest.ca/,Igloofest Montréal | Igloofest Montréal,,915558,lang-fr
+https://parlementouvert.ca/,Gardez un œil sur le Parlement du Canada | parlementouvert.ca,,915940,lang-fr
+https://www.cnfun.ca/,Meilleur Casino en ligne Canada - Top 10 casinos payants au Québec en 2026,,918205,lang-fr
+https://k2web.ca/,k²web – Création de site web pour professionnels et PME dans les Laurentides,,918860,lang-fr
+https://www.digicast.ca/,Digicast | Expertise 360° en communications et événements d'affaires,,919372,lang-fr
+https://smcq.qc.ca/,Accueil — SMCQ,,922815,qc-domain
+https://earthday.ca/,Earth Day Canada – April 22 & Every Day !,,924639,qc-postal-code
+https://www.bdeb.qc.ca/,Accueil - Collège Bois de Boulogne,,927209,qc-domain
+https://projetbiblius.ca/,Accueil - Bibliopresto,,927472,lang-fr
+https://boukili.ca/,Boukili : Livres gratuits en ligne illustrés pour enfants,,927777,lang-fr
+https://casagrecque.ca/,Restaurant Grec Authentique | Grillades | Casa Grecque,,928171,lang-fr
+https://www.cookwithcampbells.ca/,"Easy, Delicious & Quick Recipes - Easy & Delicious Recipes",,928759,qc-postal-code
+https://www.encanrapide.ca/,EncanRapide.ca / QuickAuction.ca,,929988,qc-postal-code
+https://lilyvogue.ca/,Lily Vögue - Boutique de vêtements pour femmes,,933707,lang-fr
+https://spcall.ca/,Accueil,,938817,lang-fr
+https://www.studiopommeverte.ca/,Studio Pomme Verte,,939062,lang-fr
+https://achetezlemeilleur.ca/,Achetez Le Meilleur - Magazine québécois 100% gratuit pour mieux acheter en lign,,946449,lang-fr
+https://ccnb.ca/,Accueil - CCNB,,946667,lang-fr
+https://aerocareer.ca/,Aviation Jobs and internships in Quebec and Canada | Aerocareer,,948871,qc-postal-code
+https://axe-pro.ca/,Axe pro,,950560,lang-fr
+https://cafebarista.ca/,Café Barista Microtorréfacteur | Café et Équipement pour la maison,,951742,lang-fr
+https://monster-wincasino.ca/,Monsterwin Casino Canada 2026 – 100% up to €500 + 200 Free Spins,,952538,qc-postal-code
+https://equipex.ca/,Fournitures et équipements industriels Canada | EQUIPEX,,952836,lang-fr
+https://www.esthederm.ca/,Institut Esthederm,,953956,lang-fr
+https://myeloma.ca/,Myeloma Canada homepage | Myeloma Canada,,958359,qc-postal-code
+https://www.nmedia.ca/,Nmédia — Agence Web pour vos projets et conseils numériques,,962122,lang-fr
+https://humains.ca/,Humains - Accompagnement numérique et IA pour PME,,966223,lang-fr
+https://www.griffon.ca/,Magasin de jouets - Griffon | Jeux - Jouets - Passe-temps,,966709,lang-fr
+https://www.jm.ca/,"JM | Fashion, Meet Function!",,969899,qc-postal-code
+https://www.pieces-honda.ca/,"Pièces et accessoires Honda d'origine pour moto, scooter et VTT",,983421,lang-fr
+https://www.batonrouge.ca/,"Bâton Rouge Grillhouse & Bar: Côtes levées, steaks et fruits de mer",,985726,lang-fr
+https://www.stylo.ca/,"Stylo, stylet, crayon, plume, encre, cadeaux",,986513,lang-fr
+https://conseildesarts.ca/,Conseil des arts du Canada | L’art. Nous unit.,,986715,lang-fr
+https://www.empirecovers.ca/,"Car Covers and Covers for Boats, Patio Furniture & More | EmpireCovers Canada",,987733,lang-fr
+https://cssa.gouv.qc.ca/,"Centre de services scolaire des Appalaches (CSSA), centre de formation professio",,988131,qc-domain
+https://www.huntparts.ca/,Auto Body Parts in Canada-Hunt Parts,,992594,qc-postal-code
+https://www.clclouds.ca/,"L'ACCOMPAGNEMENT TECHNOLOGIQUE, HUMAINEMENT PENSÉ",,993036,lang-fr
+https://fidelioerp.com/,Best Cloud ERP For Small To Midsize Businesses | Fidelio ERP,,995164,qc-postal-code
+https://blainville.ca/,Ville de Blainville,,995773,lang-fr
+https://instantcomptant.ca/,Instant Comptant,,996244,lang-fr
+https://eleganza.ca/,Éléganza - Artisan de votre beauté depuis plus de 20 ans.,,996314,lang-fr
+https://www.guitar-jam.ca/,Guitar Jam — partitions & accords de guitare autour du feu,,999717,lang-fr
